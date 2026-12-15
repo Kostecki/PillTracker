@@ -220,7 +220,7 @@ importers:
         version: 1.171.0(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
       '@tanstack/react-start':
         specifier: 1.170.1
-        version: 1.170.1(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(rolldown@1.4.0)(rollup@4.64.3)(vite@8.4.2(@types/node@26.6.12)(jiti@2.7.0)(sugarss@5.0.2(postcss@8.5.34))(terser@5.51.2))
+        version: 1.170.1(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(rolldown@1.4.0)(rollup@4.64.3)(vite@8.4.2(@types/node@26.6.12)(jiti@2.7.0)(sugarss@5.0.2(postcss@8.5.35))(terser@5.51.2))
       dayjs:
         specifier: 1.11.23
         version: 1.11.23
@@ -257,28 +257,28 @@ importers:
         version: 2.0.0(@types/node@26.6.12)
       '@vitejs/plugin-react':
         specifier: 6.3.1
-        version: 6.3.1(vite@8.4.2(@types/node@26.6.12)(jiti@2.7.0)(sugarss@5.0.2(postcss@8.5.34))(terser@5.51.2))
+        version: 6.3.1(vite@8.4.2(@types/node@26.6.12)(jiti@2.7.0)(sugarss@5.0.2(postcss@8.5.35))(terser@5.51.2))
       postcss:
-        specifier: 8.5.34
-        version: 8.5.34
+        specifier: 8.5.35
+        version: 8.5.35
       postcss-preset-mantine:
         specifier: 1.18.0
-        version: 1.18.0(postcss@8.5.34)
+        version: 1.18.0(postcss@8.5.35)
       postcss-simple-vars:
         specifier: 7.0.1
-        version: 7.0.1(postcss@8.5.34)
+        version: 7.0.1(postcss@8.5.35)
       typescript:
         specifier: 7.0.2
         version: 7.0.2
       vite:
         specifier: 8.4.2
-        version: 8.4.2(@types/node@26.6.12)(jiti@2.7.0)(sugarss@5.0.2(postcss@8.5.34))(terser@5.51.2)
+        version: 8.4.2(@types/node@26.6.12)(jiti@2.7.0)(sugarss@5.0.2(postcss@8.5.35))(terser@5.51.2)
       vite-plugin-pwa:
         specifier: 2.0.0
-        version: 2.0.0(@vite-pwa/assets-generator@2.0.0(@types/node@26.6.12))(vite@8.4.2(@types/node@26.6.12)(jiti@2.7.0)(sugarss@5.0.2(postcss@8.5.34))(terser@5.51.2))(workbox-build@7.4.1)(workbox-window@7.4.1)
+        version: 2.0.0(@vite-pwa/assets-generator@2.0.0(@types/node@26.6.12))(vite@8.4.2(@types/node@26.6.12)(jiti@2.7.0)(sugarss@5.0.2(postcss@8.5.35))(terser@5.51.2))(workbox-build@7.4.1)(workbox-window@7.4.1)
       vitest:
         specifier: 5.1.2
-        version: 5.1.2(@types/node@26.6.12)(vite@8.4.2(@types/node@26.6.12)(jiti@2.7.0)(sugarss@5.0.2(postcss@8.5.34))(terser@5.51.2))
+        version: 5.1.2(@types/node@26.6.12)(vite@8.4.2(@types/node@26.6.12)(jiti@2.7.0)(sugarss@5.0.2(postcss@8.5.35))(terser@5.51.2))
 
 packages:
 
@@ -2835,8 +2835,8 @@ packages:
     peerDependencies:
       postcss: ^8.2.1
 
-  postcss@8.5.34:
-    resolution: {integrity: sha512-P1Qzj0XXZjMda74C7qiVnBG90UKNbyNUAOeQRBW8X63RsIMV57gevRqjnkELdwtZ/S2/uQFksJhmwuN8xShLPw==}
+  postcss@8.5.35:
+    resolution: {integrity: sha512-BcO2AITrmcLMT9E6ePMePF2b8zIO3bDQrwcojnCZFncJ0V5cdITS09TOST7mj1wm/lCCMPmwkYUX3kY5zdLifA==}
     engines: {node: ^10 || ^12 || >=14}
 
   prettier@3.9.10:
@@ -4792,14 +4792,14 @@ snapshots:
       react: 19.3.1
       react-dom: 19.3.1(react@19.3.1)
 
-  '@tanstack/react-start-rsc@0.1.70(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(rolldown@1.4.0)(rollup@4.64.3)(vite@8.4.2(@types/node@26.6.12)(jiti@2.7.0)(sugarss@5.0.2(postcss@8.5.34))(terser@5.51.2))':
+  '@tanstack/react-start-rsc@0.1.70(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(rolldown@1.4.0)(rollup@4.64.3)(vite@8.4.2(@types/node@26.6.12)(jiti@2.7.0)(sugarss@5.0.2(postcss@8.5.35))(terser@5.51.2))':
     dependencies:
       '@tanstack/react-router': 1.171.0(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
       '@tanstack/router-core': 1.172.0
       '@tanstack/router-utils': 1.163.0
       '@tanstack/start-client-core': 1.170.40
       '@tanstack/start-fn-stubs': 1.162.0
-      '@tanstack/start-plugin-core': 1.173.1(@tanstack/react-router@1.171.0(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(rolldown@1.4.0)(rollup@4.64.3)(vite@8.4.2(@types/node@26.6.12)(jiti@2.7.0)(sugarss@5.0.2(postcss@8.5.34))(terser@5.51.2))
+      '@tanstack/start-plugin-core': 1.173.1(@tanstack/react-router@1.171.0(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(rolldown@1.4.0)(rollup@4.64.3)(vite@8.4.2(@types/node@26.6.12)(jiti@2.7.0)(sugarss@5.0.2(postcss@8.5.35))(terser@5.51.2))
       '@tanstack/start-storage-context': 1.167.42
       pathe: 2.0.3
       react: 19.3.1
@@ -4825,21 +4825,21 @@ snapshots:
       react: 19.3.1
       react-dom: 19.3.1(react@19.3.1)
 
-  '@tanstack/react-start@1.170.1(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(rolldown@1.4.0)(rollup@4.64.3)(vite@8.4.2(@types/node@26.6.12)(jiti@2.7.0)(sugarss@5.0.2(postcss@8.5.34))(terser@5.51.2))':
+  '@tanstack/react-start@1.170.1(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(rolldown@1.4.0)(rollup@4.64.3)(vite@8.4.2(@types/node@26.6.12)(jiti@2.7.0)(sugarss@5.0.2(postcss@8.5.35))(terser@5.51.2))':
     dependencies:
       '@tanstack/react-router': 1.171.0(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
       '@tanstack/react-start-client': 1.168.46(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
-      '@tanstack/react-start-rsc': 0.1.70(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(rolldown@1.4.0)(rollup@4.64.3)(vite@8.4.2(@types/node@26.6.12)(jiti@2.7.0)(sugarss@5.0.2(postcss@8.5.34))(terser@5.51.2))
+      '@tanstack/react-start-rsc': 0.1.70(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(rolldown@1.4.0)(rollup@4.64.3)(vite@8.4.2(@types/node@26.6.12)(jiti@2.7.0)(sugarss@5.0.2(postcss@8.5.35))(terser@5.51.2))
       '@tanstack/react-start-server': 1.167.53(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
       '@tanstack/router-utils': 1.163.0
       '@tanstack/start-client-core': 1.170.40
-      '@tanstack/start-plugin-core': 1.173.1(@tanstack/react-router@1.171.0(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(rolldown@1.4.0)(rollup@4.64.3)(vite@8.4.2(@types/node@26.6.12)(jiti@2.7.0)(sugarss@5.0.2(postcss@8.5.34))(terser@5.51.2))
+      '@tanstack/start-plugin-core': 1.173.1(@tanstack/react-router@1.171.0(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(rolldown@1.4.0)(rollup@4.64.3)(vite@8.4.2(@types/node@26.6.12)(jiti@2.7.0)(sugarss@5.0.2(postcss@8.5.35))(terser@5.51.2))
       '@tanstack/start-server-core': 1.169.46
       pathe: 2.0.3
       react: 19.3.1
       react-dom: 19.3.1(react@19.3.1)
     optionalDependencies:
-      vite: 8.4.2(@types/node@26.6.12)(jiti@2.7.0)(sugarss@5.0.2(postcss@8.5.34))(terser@5.51.2)
+      vite: 8.4.2(@types/node@26.6.12)(jiti@2.7.0)(sugarss@5.0.2(postcss@8.5.35))(terser@5.51.2)
     transitivePeerDependencies:
       - '@farmfe/core'
       - '@rspack/core'
@@ -4880,7 +4880,7 @@ snapshots:
     transitivePeerDependencies:
       - supports-color
 
-  '@tanstack/router-plugin@1.170.1(@tanstack/react-router@1.171.0(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(rolldown@1.4.0)(rollup@4.64.3)(vite@8.4.2(@types/node@26.6.12)(jiti@2.7.0)(sugarss@5.0.2(postcss@8.5.34))(terser@5.51.2))':
+  '@tanstack/router-plugin@1.170.1(@tanstack/react-router@1.171.0(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(rolldown@1.4.0)(rollup@4.64.3)(vite@8.4.2(@types/node@26.6.12)(jiti@2.7.0)(sugarss@5.0.2(postcss@8.5.35))(terser@5.51.2))':
     dependencies:
       '@babel/core': 7.29.7
       '@babel/template': 7.29.7
@@ -4889,11 +4889,11 @@ snapshots:
       '@tanstack/router-generator': 1.169.1
       '@tanstack/router-utils': 1.163.0
       chokidar: 5.0.0
-      unplugin: 3.7.0(rolldown@1.4.0)(rollup@4.64.3)(vite@8.4.2(@types/node@26.6.12)(jiti@2.7.0)(sugarss@5.0.2(postcss@8.5.34))(terser@5.51.2))
+      unplugin: 3.7.0(rolldown@1.4.0)(rollup@4.64.3)(vite@8.4.2(@types/node@26.6.12)(jiti@2.7.0)(sugarss@5.0.2(postcss@8.5.35))(terser@5.51.2))
       zod: 4.6.5
     optionalDependencies:
       '@tanstack/react-router': 1.171.0(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
-      vite: 8.4.2(@types/node@26.6.12)(jiti@2.7.0)(sugarss@5.0.2(postcss@8.5.34))(terser@5.51.2)
+      vite: 8.4.2(@types/node@26.6.12)(jiti@2.7.0)(sugarss@5.0.2(postcss@8.5.35))(terser@5.51.2)
     transitivePeerDependencies:
       - '@farmfe/core'
       - '@rspack/core'
@@ -4926,7 +4926,7 @@ snapshots:
 
   '@tanstack/start-fn-stubs@1.162.0': {}
 
-  '@tanstack/start-plugin-core@1.173.1(@tanstack/react-router@1.171.0(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(rolldown@1.4.0)(rollup@4.64.3)(vite@8.4.2(@types/node@26.6.12)(jiti@2.7.0)(sugarss@5.0.2(postcss@8.5.34))(terser@5.51.2))':
+  '@tanstack/start-plugin-core@1.173.1(@tanstack/react-router@1.171.0(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(rolldown@1.4.0)(rollup@4.64.3)(vite@8.4.2(@types/node@26.6.12)(jiti@2.7.0)(sugarss@5.0.2(postcss@8.5.35))(terser@5.51.2))':
     dependencies:
       '@babel/code-frame': 7.29.7
       '@babel/core': 7.29.7
@@ -4934,7 +4934,7 @@ snapshots:
       '@jridgewell/remapping': 2.3.5
       '@tanstack/router-core': 1.172.0
       '@tanstack/router-generator': 1.169.1
-      '@tanstack/router-plugin': 1.170.1(@tanstack/react-router@1.171.0(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(rolldown@1.4.0)(rollup@4.64.3)(vite@8.4.2(@types/node@26.6.12)(jiti@2.7.0)(sugarss@5.0.2(postcss@8.5.34))(terser@5.51.2))
+      '@tanstack/router-plugin': 1.170.1(@tanstack/react-router@1.171.0(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(rolldown@1.4.0)(rollup@4.64.3)(vite@8.4.2(@types/node@26.6.12)(jiti@2.7.0)(sugarss@5.0.2(postcss@8.5.35))(terser@5.51.2))
       '@tanstack/router-utils': 1.163.0
       '@tanstack/start-server-core': 1.169.46
       exsolve: 1.1.3
@@ -4946,11 +4946,11 @@ snapshots:
       srvx: 1.0.5
       tinyglobby: 0.2.17
       ufo: 1.6.4
-      vitefu: 1.1.3(vite@8.4.2(@types/node@26.6.12)(jiti@2.7.0)(sugarss@5.0.2(postcss@8.5.34))(terser@5.51.2))
+      vitefu: 1.1.3(vite@8.4.2(@types/node@26.6.12)(jiti@2.7.0)(sugarss@5.0.2(postcss@8.5.35))(terser@5.51.2))
       xmlbuilder2: 4.0.3
       zod: 4.6.5
     optionalDependencies:
-      vite: 8.4.2(@types/node@26.6.12)(jiti@2.7.0)(sugarss@5.0.2(postcss@8.5.34))(terser@5.51.2)
+      vite: 8.4.2(@types/node@26.6.12)(jiti@2.7.0)(sugarss@5.0.2(postcss@8.5.35))(terser@5.51.2)
     transitivePeerDependencies:
       - '@farmfe/core'
       - '@rspack/core'
@@ -5111,19 +5111,19 @@ snapshots:
     transitivePeerDependencies:
       - '@types/node'
 
-  '@vitejs/plugin-react@6.3.1(vite@8.4.2(@types/node@26.6.12)(jiti@2.7.0)(sugarss@5.0.2(postcss@8.5.34))(terser@5.51.2))':
+  '@vitejs/plugin-react@6.3.1(vite@8.4.2(@types/node@26.6.12)(jiti@2.7.0)(sugarss@5.0.2(postcss@8.5.35))(terser@5.51.2))':
     dependencies:
       '@rolldown/pluginutils': 1.1.1
-      vite: 8.4.2(@types/node@26.6.12)(jiti@2.7.0)(sugarss@5.0.2(postcss@8.5.34))(terser@5.51.2)
+      vite: 8.4.2(@types/node@26.6.12)(jiti@2.7.0)(sugarss@5.0.2(postcss@8.5.35))(terser@5.51.2)
 
-  '@vitest/mocker@5.1.2(vite@8.4.2(@types/node@26.6.12)(jiti@2.7.0)(sugarss@5.0.2(postcss@8.5.34))(terser@5.51.2))':
+  '@vitest/mocker@5.1.2(vite@8.4.2(@types/node@26.6.12)(jiti@2.7.0)(sugarss@5.0.2(postcss@8.5.35))(terser@5.51.2))':
     dependencies:
       '@jridgewell/trace-mapping': 0.3.31
       '@vitest/spy': 5.1.2
       estree-walker: 3.0.3
       magic-string: 1.4.5
     optionalDependencies:
-      vite: 8.4.2(@types/node@26.6.12)(jiti@2.7.0)(sugarss@5.0.2(postcss@8.5.34))(terser@5.51.2)
+      vite: 8.4.2(@types/node@26.6.12)(jiti@2.7.0)(sugarss@5.0.2(postcss@8.5.35))(terser@5.51.2)
 
   '@vitest/spy@5.1.2': {}
 
@@ -5972,40 +5972,40 @@ snapshots:
 
   possible-typed-array-names@1.1.0: {}
 
-  postcss-js@4.1.0(postcss@8.5.34):
+  postcss-js@4.1.0(postcss@8.5.35):
     dependencies:
       camelcase-css: 2.0.1
-      postcss: 8.5.34
+      postcss: 8.5.35
 
-  postcss-mixins@12.1.2(postcss@8.5.34):
+  postcss-mixins@12.1.2(postcss@8.5.35):
     dependencies:
-      postcss: 8.5.34
-      postcss-js: 4.1.0(postcss@8.5.34)
-      postcss-simple-vars: 7.0.1(postcss@8.5.34)
-      sugarss: 5.0.2(postcss@8.5.34)
+      postcss: 8.5.35
+      postcss-js: 4.1.0(postcss@8.5.35)
+      postcss-simple-vars: 7.0.1(postcss@8.5.35)
+      sugarss: 5.0.2(postcss@8.5.35)
       tinyglobby: 0.2.17
 
-  postcss-nested@7.0.2(postcss@8.5.34):
+  postcss-nested@7.0.2(postcss@8.5.35):
     dependencies:
-      postcss: 8.5.34
+      postcss: 8.5.35
       postcss-selector-parser: 7.1.6
 
-  postcss-preset-mantine@1.18.0(postcss@8.5.34):
+  postcss-preset-mantine@1.18.0(postcss@8.5.35):
     dependencies:
-      postcss: 8.5.34
-      postcss-mixins: 12.1.2(postcss@8.5.34)
-      postcss-nested: 7.0.2(postcss@8.5.34)
+      postcss: 8.5.35
+      postcss-mixins: 12.1.2(postcss@8.5.35)
+      postcss-nested: 7.0.2(postcss@8.5.35)
 
   postcss-selector-parser@7.1.6:
     dependencies:
       cssesc: 3.0.0
       util-deprecate: 1.0.2
 
-  postcss-simple-vars@7.0.1(postcss@8.5.34):
+  postcss-simple-vars@7.0.1(postcss@8.5.35):
     dependencies:
-      postcss: 8.5.34
+      postcss: 8.5.35
 
-  postcss@8.5.34:
+  postcss@8.5.35:
     dependencies:
       nanoid: 3.3.20
       picocolors: 1.1.1
@@ -6447,9 +6447,9 @@ snapshots:
 
   strip-comments@2.0.1: {}
 
-  sugarss@5.0.2(postcss@8.5.34):
+  sugarss@5.0.2(postcss@8.5.35):
     dependencies:
-      postcss: 8.5.34
+      postcss: 8.5.35
 
   supports-preserve-symlinks-flag@1.0.0: {}
 
@@ -6594,7 +6594,7 @@ snapshots:
 
   universalify@2.0.1: {}
 
-  unplugin@3.7.0(rolldown@1.4.0)(rollup@4.64.3)(vite@8.4.2(@types/node@26.6.12)(jiti@2.7.0)(sugarss@5.0.2(postcss@8.5.34))(terser@5.51.2)):
+  unplugin@3.7.0(rolldown@1.4.0)(rollup@4.64.3)(vite@8.4.2(@types/node@26.6.12)(jiti@2.7.0)(sugarss@5.0.2(postcss@8.5.35))(terser@5.51.2)):
     dependencies:
       '@jridgewell/remapping': 2.3.5
       '@rolldown/pluginutils': 1.1.1
@@ -6603,7 +6603,7 @@ snapshots:
     optionalDependencies:
       rolldown: 1.4.0
       rollup: 4.64.3
-      vite: 8.4.2(@types/node@26.6.12)(jiti@2.7.0)(sugarss@5.0.2(postcss@8.5.34))(terser@5.51.2)
+      vite: 8.4.2(@types/node@26.6.12)(jiti@2.7.0)(sugarss@5.0.2(postcss@8.5.35))(terser@5.51.2)
 
   unstorage@2.0.0-alpha.10: {}
 
@@ -6653,12 +6653,12 @@ snapshots:
       d3-time: 3.1.0
       d3-timer: 3.0.1
 
-  vite-plugin-pwa@2.0.0(@vite-pwa/assets-generator@2.0.0(@types/node@26.6.12))(vite@8.4.2(@types/node@26.6.12)(jiti@2.7.0)(sugarss@5.0.2(postcss@8.5.34))(terser@5.51.2))(workbox-build@7.4.1)(workbox-window@7.4.1):
+  vite-plugin-pwa@2.0.0(@vite-pwa/assets-generator@2.0.0(@types/node@26.6.12))(vite@8.4.2(@types/node@26.6.12)(jiti@2.7.0)(sugarss@5.0.2(postcss@8.5.35))(terser@5.51.2))(workbox-build@7.4.1)(workbox-window@7.4.1):
     dependencies:
       debug: 4.4.3
       pretty-bytes: 6.1.1
       tinyglobby: 0.2.17
-      vite: 8.4.2(@types/node@26.6.12)(jiti@2.7.0)(sugarss@5.0.2(postcss@8.5.34))(terser@5.51.2)
+      vite: 8.4.2(@types/node@26.6.12)(jiti@2.7.0)(sugarss@5.0.2(postcss@8.5.35))(terser@5.51.2)
       workbox-build: 7.4.1
       workbox-window: 7.4.1
     optionalDependencies:
@@ -6666,11 +6666,11 @@ snapshots:
     transitivePeerDependencies:
       - supports-color
 
-  vite@8.4.2(@types/node@26.6.12)(jiti@2.7.0)(sugarss@5.0.2(postcss@8.5.34))(terser@5.51.2):
+  vite@8.4.2(@types/node@26.6.12)(jiti@2.7.0)(sugarss@5.0.2(postcss@8.5.35))(terser@5.51.2):
     dependencies:
       lightningcss: 1.33.0
       picomatch: 4.0.7
-      postcss: 8.5.34
+      postcss: 8.5.35
       rolldown: 1.4.0
       tinyglobby: 0.2.17
     optionalDependencies:
@@ -6678,17 +6678,17 @@ snapshots:
       fsevents: 2.3.3
       jiti: 2.7.0
       napi-windows-process-start-time: 0.1.0
-      sugarss: 5.0.2(postcss@8.5.34)
+      sugarss: 5.0.2(postcss@8.5.35)
       terser: 5.51.2
 
-  vitefu@1.1.3(vite@8.4.2(@types/node@26.6.12)(jiti@2.7.0)(sugarss@5.0.2(postcss@8.5.34))(terser@5.51.2)):
+  vitefu@1.1.3(vite@8.4.2(@types/node@26.6.12)(jiti@2.7.0)(sugarss@5.0.2(postcss@8.5.35))(terser@5.51.2)):
     optionalDependencies:
-      vite: 8.4.2(@types/node@26.6.12)(jiti@2.7.0)(sugarss@5.0.2(postcss@8.5.34))(terser@5.51.2)
+      vite: 8.4.2(@types/node@26.6.12)(jiti@2.7.0)(sugarss@5.0.2(postcss@8.5.35))(terser@5.51.2)
 
-  vitest@5.1.2(@types/node@26.6.12)(vite@8.4.2(@types/node@26.6.12)(jiti@2.7.0)(sugarss@5.0.2(postcss@8.5.34))(terser@5.51.2)):
+  vitest@5.1.2(@types/node@26.6.12)(vite@8.4.2(@types/node@26.6.12)(jiti@2.7.0)(sugarss@5.0.2(postcss@8.5.35))(terser@5.51.2)):
     dependencies:
       '@types/chai': 5.2.3
-      '@vitest/mocker': 5.1.2(vite@8.4.2(@types/node@26.6.12)(jiti@2.7.0)(sugarss@5.0.2(postcss@8.5.34))(terser@5.51.2))
+      '@vitest/mocker': 5.1.2(vite@8.4.2(@types/node@26.6.12)(jiti@2.7.0)(sugarss@5.0.2(postcss@8.5.35))(terser@5.51.2))
       chai: 6.3.0
       es-module-lexer: 2.3.2
       expect-type: 1.4.0
@@ -6699,7 +6699,7 @@ snapshots:
       tinybench: 6.2.4
       tinyexec: 1.3.1
       tinyglobby: 0.2.17
-      vite: 8.4.2(@types/node@26.6.12)(jiti@2.7.0)(sugarss@5.0.2(postcss@8.5.34))(terser@5.51.2)
+      vite: 8.4.2(@types/node@26.6.12)(jiti@2.7.0)(sugarss@5.0.2(postcss@8.5.35))(terser@5.51.2)
       why-is-node-running: 3.2.1
     optionalDependencies:
       '@types/node': 26.6.12
